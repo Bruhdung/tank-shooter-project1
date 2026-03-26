@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Shooter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-overlay">
+            <div id="score-container">Score: <span id="score">0</span></div>
+            <div id="level-container">Level: <span id="level">1</span></div>
+            <div id="lives-container">Lives: <span id="lives">3</span></div>
+        </div>
+        <div id="start-screen" class="screen">
+            <h1>Tank Shooter</h1>
+            <p>Move: WASD | Aim: Mouse | Shoot: Click</p>
+            <button id="start-btn">Start Game</button>
+        </div>
+        <div id="upgrade-screen" class="screen hidden">
+            <h1>Level Up!</h1>
+            <p>Choose your upgrade:</p>
+            <div id="upgrade-options"></div>
+        </div>
+        <div id="game-over-screen" class="screen hidden">
+            <h1>Game Over</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">Try Again</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
