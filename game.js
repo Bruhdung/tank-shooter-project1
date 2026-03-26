@@ -302,7 +302,7 @@ const upgrades = [
     { name: 'Increased Fire Rate', apply: () => player.fireRate = (player.fireRate || 1000) * 0.8 },
     { name: 'Faster Bullets', apply: () => player.bulletSpeed = (player.bulletSpeed || 10) * 1.2 },
     { name: 'Increased Speed', apply: () => player.speed *= 1.15 },
-    { name: 'Health Pack', apply: () => lives++ },
+    { name: 'shield', apply: () => lives++ },
 ];
 
 function pauseGameForUpgrade() {
